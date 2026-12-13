@@ -8,4 +8,4 @@ Semester: 5th Sem
 
 Branch: Computer Science & Engineering (CSE)
 
-Session: 2026–2027
+Session: 2024–2028
